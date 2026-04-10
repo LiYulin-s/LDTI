@@ -1,0 +1,21 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+@plugin 'daisyui' {
+	themes: all;
+}
+
+:root {
+	--bg-base: linear-gradient(135deg, #fff1d6 0%, #ffe7ea 42%, #d7f3ff 100%);
+	--ink: #151515;
+}
+
+html,
+body {
+	min-height: 100%;
+}
+
+body {
+	background: var(--bg-base);
+	color: var(--ink);
+	font-family: 'Space Grotesk', 'Noto Sans SC', sans-serif;
+}
